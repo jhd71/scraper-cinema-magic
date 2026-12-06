@@ -3,7 +3,7 @@
   "ville": "Le Creusot",
   "date": "2026-12-06",
   "dateLabel": "Aujourd'hui",
-  "scraped_at": "2026-12-06T14:52:55.705Z",
+  "scraped_at": "2026-12-06T22:10:04.996Z",
   "films": [
     {
       "titre": "Astérix - Le Royaume de Nubie",
@@ -150,16 +150,6 @@
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/ee/1d/ee1d9a9f275b9d7332cf8dff0c5dfd27.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/1000034007-scrooge/"
-    },
-    {
-      "titre": "Hope",
-      "genre": "Film",
-      "duree": "2h 37min",
-      "horaires": [
-        "20:20"
-      ],
-      "affiche": "https://all.web.img.acsta.net/r_250_x/img/37/eb/37eb88a0ce51e0295cac6fca4884a609.jpg",
-      "lien": "https://www.cinemamagic-creusot.fr/films/314882-hope/"
     }
   ]
 }
