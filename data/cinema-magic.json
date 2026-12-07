@@ -1,30 +1,17 @@
 {
   "cinema": "Cinema Magic",
   "ville": "Le Creusot",
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "dateLabel": "Aujourd'hui",
-  "scraped_at": "2026-12-06T22:10:04.996Z",
+  "scraped_at": "2026-12-07T05:11:18.252Z",
   "films": [
-    {
-      "titre": "Astérix - Le Royaume de Nubie",
-      "genre": "Film",
-      "duree": "1h 26min",
-      "horaires": [
-        "10:15",
-        "14:15",
-        "16:45",
-        "18:30"
-      ],
-      "affiche": "https://all.web.img.acsta.net/r_250_x/img/5d/82/5d822abd6caebdff0b065a16e93b7f76.jpg",
-      "lien": "https://www.cinemamagic-creusot.fr/films/313265-asterix-le-royaume-de-nubie/"
-    },
     {
       "titre": "Behemoth!",
       "genre": "Film",
       "duree": "2h 7min",
       "horaires": [
-        "16:10",
-        "20:50"
+        "13:50",
+        "18:30"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/ee/82/ee82b695c2cf530c4e2c9bee7e148511.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/1000021740-behemoth/"
@@ -34,8 +21,8 @@
       "genre": "Film",
       "duree": "1h 30min",
       "horaires": [
-        "12:30",
-        "16:40"
+        "15:05",
+        "18:40"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/6b/d1/6bd13f369a26f94b8d556c14ace58657.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/1000038378-claude/"
@@ -45,33 +32,18 @@
       "genre": "Film",
       "duree": "1h 19min",
       "horaires": [
-        "10:45",
-        "18:30"
+        "17:00"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/f8/25/f825b352d6167e959bf9e1ff5c54f681.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/1000044336-mon-fils-president/"
-    },
-    {
-      "titre": "Billie, à la croisée des mondes",
-      "genre": "Film",
-      "duree": "1h 46min",
-      "horaires": [
-        "10:30",
-        "12:00",
-        "14:30",
-        "16:15",
-        "18:40"
-      ],
-      "affiche": "https://all.web.img.acsta.net/r_250_x/img/e1/e2/e1e26762a29dabe9fec6d1bf189bb4fa.jpg",
-      "lien": "https://www.cinemamagic-creusot.fr/films/312529-billie-a-la-croisee-des-mondes/"
     },
     {
       "titre": "Demain je tombe amoureux",
       "genre": "Film",
       "duree": "1h 47min",
       "horaires": [
-        "14:00",
-        "18:40"
+        "16:20",
+        "21:00"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/38/58/3858f877d88532b0c1a8da62e26b8b2c.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/1000004190-demain-je-tombe-amoureux/"
@@ -81,8 +53,8 @@
       "genre": "Film",
       "duree": "1h 46min",
       "horaires": [
-        "17:20",
-        "21:10"
+        "13:50",
+        "19:00"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/e7/b2/e7b2d3047feb71205387d7e2b34d02a2.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/1000016814-mon-beau-pere-ma-belle-fille-et-moi/"
@@ -92,19 +64,28 @@
       "genre": "Film",
       "duree": "1h 31min",
       "horaires": [
-        "12:35",
-        "19:20"
+        "21:10"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/de/01/de019123ff2a620ecfc2c45bc743ab01.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/316136-camembert/"
+    },
+    {
+      "titre": "Gabin",
+      "genre": "Film",
+      "duree": "1h 45min",
+      "horaires": [
+        "18:15"
+      ],
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/f4/f9/f4f9596241435673ee4b9e67ced5cbac.jpg",
+      "lien": "https://www.cinemamagic-creusot.fr/films/298873-gabin/"
     },
     {
       "titre": "Hunger Games : Lever de soleil sur la moisson",
       "genre": "Film",
       "duree": "2h 38min",
       "horaires": [
-        "14:25",
-        "20:20"
+        "20:20",
+        "16:00"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/f1/24/f124e39fa139536fceb9005cab53fc04.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/1000004528-hunger-games-lever-de-soleil-sur-la-moisson/"
@@ -114,8 +95,7 @@
       "genre": "Film",
       "duree": "1h 27min",
       "horaires": [
-        "12:40",
-        "20:50"
+        "18:50"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/2f/ab/2fabb861ff01b7c43b24c0cdafb0931a.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/1000022995-jupiter/"
@@ -125,31 +105,61 @@
       "genre": "Film",
       "duree": "1h 35min",
       "horaires": [
-        "12:00"
+        "14:15"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/0a/18/0a18acf83e57e18b7826971f3720dfc4.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/1000037363-ce-qui-nous-mene-a-toi/"
+    },
+    {
+      "titre": "Face à face",
+      "genre": "Film",
+      "duree": "1h 24min",
+      "horaires": [
+        "13:50"
+      ],
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/fa/0a/fa0a0d5d947a0fd8fa095219777db6e1.jpg",
+      "lien": "https://www.cinemamagic-creusot.fr/films/1000040446-face-a-face/"
     },
     {
       "titre": "Il faut brûler Maman",
       "genre": "Film",
       "duree": "1h 21min",
       "horaires": [
-        "10:25"
+        "13:30",
+        "20:50"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/b7/22/b722617d1263956a4b556c739a49afc3.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/1000039483-il-faut-bruler-maman/"
     },
     {
-      "titre": "Scrooge",
+      "titre": "Godzilla Minus Zero",
       "genre": "Film",
-      "duree": "1h 56min",
+      "duree": "2h 15min",
       "horaires": [
-        "10:20",
-        "14:20"
+        "20:25"
       ],
-      "affiche": "https://all.web.img.acsta.net/r_250_x/img/ee/1d/ee1d9a9f275b9d7332cf8dff0c5dfd27.jpg",
-      "lien": "https://www.cinemamagic-creusot.fr/films/1000034007-scrooge/"
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/62/57/625799426a89e53445b5fb0b842cd241.jpg",
+      "lien": "https://www.cinemamagic-creusot.fr/films/1000014492-godzilla-minus-zero/"
+    },
+    {
+      "titre": "L'Affaire Marie-Claire",
+      "genre": "Film",
+      "duree": "1h 42min",
+      "horaires": [
+        "16:15"
+      ],
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/4a/3c/4a3cf95bb345d5d71bdc7acf3430323b.jpg",
+      "lien": "https://www.cinemamagic-creusot.fr/films/323550-laffaire-marie-claire/"
+    },
+    {
+      "titre": "Les Misérables",
+      "genre": "Film",
+      "duree": "2h 56min",
+      "horaires": [
+        "15:30"
+      ],
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/5a/41/5a4186d62d534f2da65c2e9e8e822a34.jpg",
+      "lien": "https://www.cinemamagic-creusot.fr/films/326160-les-miserables/"
     }
   ]
 }
