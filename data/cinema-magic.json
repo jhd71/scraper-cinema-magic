@@ -1,17 +1,27 @@
 {
   "cinema": "Cinema Magic",
   "ville": "Le Creusot",
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "dateLabel": "Aujourd'hui",
-  "scraped_at": "2026-12-10T09:06:18.799Z",
+  "scraped_at": "2026-12-11T04:58:48.684Z",
   "films": [
+    {
+      "titre": "I Play Rocky",
+      "genre": "Film",
+      "duree": "2h 8min",
+      "horaires": [
+        "20:40"
+      ],
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/c9/87/c987728956b7340e22556d9a7502af9d.jpg",
+      "lien": "https://www.cinemamagic-creusot.fr/films/1000002678-i-play-rocky/"
+    },
     {
       "titre": "Changer l'eau des fleurs",
       "genre": "Film",
       "duree": "2h 18min",
       "horaires": [
-        "15:50",
-        "20:40"
+        "14:00",
+        "18:40"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/03/32/0332a2d334cbea8daf1ef07ddbe68a6f.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/1000018371-changer-leau-des-fleurs/"
@@ -21,19 +31,30 @@
       "genre": "Film",
       "duree": "1h 55min",
       "horaires": [
-        "14:00",
-        "18:10"
+        "15:50",
+        "21:10"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/1b/50/1b50049fc981113046fe9dc7c9aaa209.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/1000033622-mariage-au-gout-dorange/"
+    },
+    {
+      "titre": "Astérix - Le Royaume de Nubie",
+      "genre": "Film",
+      "duree": "1h 26min",
+      "horaires": [
+        "18:40",
+        "21:10"
+      ],
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/5d/82/5d822abd6caebdff0b065a16e93b7f76.jpg",
+      "lien": "https://www.cinemamagic-creusot.fr/films/313265-asterix-le-royaume-de-nubie/"
     },
     {
       "titre": "Behemoth!",
       "genre": "Film",
       "duree": "2h 7min",
       "horaires": [
-        "16:00",
-        "20:20"
+        "14:10",
+        "18:30"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/ee/82/ee82b695c2cf530c4e2c9bee7e148511.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/1000021740-behemoth/"
@@ -43,8 +64,8 @@
       "genre": "Film",
       "duree": "1h 30min",
       "horaires": [
-        "14:00",
-        "18:30"
+        "16:40",
+        "21:00"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/6b/d1/6bd13f369a26f94b8d556c14ace58657.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/1000038378-claude/"
@@ -54,38 +75,37 @@
       "genre": "Film",
       "duree": "1h 19min",
       "horaires": [
-        "20:30"
+        "14:10"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/f8/25/f825b352d6167e959bf9e1ff5c54f681.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/1000044336-mon-fils-president/"
+    },
+    {
+      "titre": "Billie, à la croisée des mondes",
+      "genre": "Film",
+      "duree": "1h 46min",
+      "horaires": [
+        "20:45"
+      ],
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/e1/e2/e1e26762a29dabe9fec6d1bf189bb4fa.jpg",
+      "lien": "https://www.cinemamagic-creusot.fr/films/312529-billie-a-la-croisee-des-mondes/"
     },
     {
       "titre": "Demain je tombe amoureux",
       "genre": "Film",
       "duree": "1h 47min",
       "horaires": [
-        "16:00"
+        "16:30"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/38/58/3858f877d88532b0c1a8da62e26b8b2c.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/1000004190-demain-je-tombe-amoureux/"
-    },
-    {
-      "titre": "Mon beau-père, ma belle-fille et moi",
-      "genre": "Film",
-      "duree": "1h 46min",
-      "horaires": [
-        "13:55",
-        "18:15"
-      ],
-      "affiche": "https://all.web.img.acsta.net/r_250_x/img/e7/b2/e7b2d3047feb71205387d7e2b34d02a2.jpg",
-      "lien": "https://www.cinemamagic-creusot.fr/films/1000016814-mon-beau-pere-ma-belle-fille-et-moi/"
     },
     {
       "titre": "Paper Tiger",
       "genre": "Film",
       "duree": "1h 54min",
       "horaires": [
-        "21:00"
+        "18:30"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/1b/6d/1b6dc1a4bbc7a3ae72b48a29cff63b90.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/1000014559-paper-tiger/"
@@ -95,27 +115,17 @@
       "genre": "Film",
       "duree": "1h 31min",
       "horaires": [
-        "16:10"
+        "16:30"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/de/01/de019123ff2a620ecfc2c45bc743ab01.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/316136-camembert/"
-    },
-    {
-      "titre": "Gabin",
-      "genre": "Film",
-      "duree": "1h 45min",
-      "horaires": [
-        "18:20"
-      ],
-      "affiche": "https://all.web.img.acsta.net/r_250_x/img/f4/f9/f4f9596241435673ee4b9e67ced5cbac.jpg",
-      "lien": "https://www.cinemamagic-creusot.fr/films/298873-gabin/"
     },
     {
       "titre": "Hunger Games : Lever de soleil sur la moisson",
       "genre": "Film",
       "duree": "2h 38min",
       "horaires": [
-        "20:20"
+        "18:10"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/f1/24/f124e39fa139536fceb9005cab53fc04.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/1000004528-hunger-games-lever-de-soleil-sur-la-moisson/"
@@ -125,31 +135,10 @@
       "genre": "Film",
       "duree": "1h 27min",
       "horaires": [
-        "13:50"
+        "16:40"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/2f/ab/2fabb861ff01b7c43b24c0cdafb0931a.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/1000022995-jupiter/"
-    },
-    {
-      "titre": "Il faut brûler Maman",
-      "genre": "Film",
-      "duree": "1h 21min",
-      "horaires": [
-        "16:15"
-      ],
-      "affiche": "https://all.web.img.acsta.net/r_250_x/img/b7/22/b722617d1263956a4b556c739a49afc3.jpg",
-      "lien": "https://www.cinemamagic-creusot.fr/films/1000039483-il-faut-bruler-maman/"
-    },
-    {
-      "titre": "Les Yeux Verts",
-      "genre": "Film",
-      "duree": "1h 23min",
-      "horaires": [
-        "13:30",
-        "18:30"
-      ],
-      "affiche": "https://all.web.img.acsta.net/r_250_x/img/86/01/8601759cd1a3d711410025558f077884.jpg",
-      "lien": "https://www.cinemamagic-creusot.fr/films/323956-les-yeux-verts/"
     }
   ]
 }
