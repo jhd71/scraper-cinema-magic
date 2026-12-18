@@ -3,7 +3,7 @@
   "ville": "Le Creusot",
   "date": "2026-12-18",
   "dateLabel": "Aujourd'hui",
-  "scraped_at": "2026-12-18T08:59:08.796Z",
+  "scraped_at": "2026-12-18T15:37:00.963Z",
   "films": [
     {
       "titre": "Avengers: Doomsday",
@@ -73,7 +73,6 @@
       "genre": "Film",
       "duree": "1h 30min",
       "horaires": [
-        "14:30",
         "18:30"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/6b/d1/6bd13f369a26f94b8d556c14ace58657.jpg",
