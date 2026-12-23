@@ -3,7 +3,7 @@
   "ville": "Le Creusot",
   "date": "2026-12-23",
   "dateLabel": "Aujourd'hui",
-  "scraped_at": "2026-12-23T09:21:34.477Z",
+  "scraped_at": "2026-12-23T18:24:45.543Z",
   "films": [
     {
       "titre": "Angry Birds - La grande envolée",
@@ -54,7 +54,8 @@
       "genre": "Film",
       "duree": "2h 31min",
       "horaires": [
-        "15:30"
+        "15:30",
+        "20:40"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/21/29/2129fe829e43bdd836a3219ee3636b3c.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/324508-dune-troisieme-partie/"
@@ -130,16 +131,6 @@
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/8d/83/8d83a48361975803f2fd8f9eb6359c2b.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/1000020962-a-jamais-les-premieres/"
-    },
-    {
-      "titre": "Dune",
-      "genre": "Film",
-      "duree": "2h 17min",
-      "horaires": [
-        "20:40"
-      ],
-      "affiche": "https://all.web.img.acsta.net/r_250_x/img/32/5f/325fcabf888af3b69428ce8e48921bf9.jpg",
-      "lien": "https://www.cinemamagic-creusot.fr/films/176-dune/"
     },
     {
       "titre": "Le Mécano de la Générale",
