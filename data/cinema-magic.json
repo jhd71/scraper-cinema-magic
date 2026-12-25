@@ -3,7 +3,7 @@
   "ville": "Le Creusot",
   "date": "2026-12-25",
   "dateLabel": "Aujourd'hui",
-  "scraped_at": "2026-12-25T09:41:05.923Z",
+  "scraped_at": "2026-12-25T18:04:16.590Z",
   "films": [
     {
       "titre": "Angry Birds - La grande envolée",
@@ -46,6 +46,16 @@
       "lien": "https://www.cinemamagic-creusot.fr/films/269068-avengers-doomsday/"
     },
     {
+      "titre": "Dune : Troisième partie",
+      "genre": "Film",
+      "duree": "2h 31min",
+      "horaires": [
+        "20:30"
+      ],
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/21/29/2129fe829e43bdd836a3219ee3636b3c.jpg",
+      "lien": "https://www.cinemamagic-creusot.fr/films/324508-dune-troisieme-partie/"
+    },
+    {
       "titre": "Changer l'eau des fleurs",
       "genre": "Film",
       "duree": "2h 18min",
@@ -84,16 +94,6 @@
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/e1/e2/e1e26762a29dabe9fec6d1bf189bb4fa.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/312529-billie-a-la-croisee-des-mondes/"
-    },
-    {
-      "titre": "Dune",
-      "genre": "Film",
-      "duree": "2h 17min",
-      "horaires": [
-        "20:30"
-      ],
-      "affiche": "https://all.web.img.acsta.net/r_250_x/img/32/5f/325fcabf888af3b69428ce8e48921bf9.jpg",
-      "lien": "https://www.cinemamagic-creusot.fr/films/176-dune/"
     },
     {
       "titre": "Le Père Noël est une ordure",
