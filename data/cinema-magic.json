@@ -3,14 +3,14 @@
   "ville": "Le Creusot",
   "date": "2026-12-25",
   "dateLabel": "Aujourd'hui",
-  "scraped_at": "2026-12-25T00:57:57.926Z",
+  "scraped_at": "2026-12-25T09:41:05.923Z",
   "films": [
     {
       "titre": "Angry Birds - La grande envolée",
       "genre": "Film",
       "duree": "1h 38min",
       "horaires": [
-        "16:30"
+        "18:20"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/ab/52/ab526f846201e888649223195b50d77d.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/1000004507-angry-birds-la-grande-envolee/"
@@ -20,7 +20,7 @@
       "genre": "Film",
       "duree": "2h 8min",
       "horaires": [
-        "15:45"
+        "18:00"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/c9/87/c987728956b7340e22556d9a7502af9d.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/1000002678-i-play-rocky/"
@@ -30,7 +30,7 @@
       "genre": "Film",
       "duree": "2h 1min",
       "horaires": [
-        "16:20"
+        "20:20"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/22/8f/228f67224e6ed8c4b53925421847d4e0.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/274111-jumanji-bienvenue-dans-notre-monde/"
@@ -40,47 +40,37 @@
       "genre": "Film",
       "duree": "2h 31min",
       "horaires": [
-        "13:40"
+        "20:45"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/96/b8/96b820cf08a6a55ab2349f24a374567f.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/269068-avengers-doomsday/"
-    },
-    {
-      "titre": "Dune : Troisième partie",
-      "genre": "Film",
-      "duree": "2h 31min",
-      "horaires": [
-        "16:00"
-      ],
-      "affiche": "https://all.web.img.acsta.net/r_250_x/img/21/29/2129fe829e43bdd836a3219ee3636b3c.jpg",
-      "lien": "https://www.cinemamagic-creusot.fr/films/324508-dune-troisieme-partie/"
     },
     {
       "titre": "Changer l'eau des fleurs",
       "genre": "Film",
       "duree": "2h 18min",
       "horaires": [
-        "13:45"
+        "18:00"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/03/32/0332a2d334cbea8daf1ef07ddbe68a6f.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/1000018371-changer-leau-des-fleurs/"
     },
     {
-      "titre": "Le Chat chapeauté",
+      "titre": "Mariage au goût d'orange",
       "genre": "Film",
-      "duree": "1h 47min",
+      "duree": "1h 55min",
       "horaires": [
-        "13:45"
+        "18:15"
       ],
-      "affiche": "https://all.web.img.acsta.net/r_250_x/img/f6/50/f6509a9e13b24278f5961d06bbbbf393.jpg",
-      "lien": "https://www.cinemamagic-creusot.fr/films/204864-le-chat-chapeaute/"
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/1b/50/1b50049fc981113046fe9dc7c9aaa209.jpg",
+      "lien": "https://www.cinemamagic-creusot.fr/films/1000033622-mariage-au-gout-dorange/"
     },
     {
       "titre": "Astérix - Le Royaume de Nubie",
       "genre": "Film",
       "duree": "1h 26min",
       "horaires": [
-        "16:10"
+        "18:30"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/5d/82/5d822abd6caebdff0b065a16e93b7f76.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/313265-asterix-le-royaume-de-nubie/"
@@ -90,10 +80,30 @@
       "genre": "Film",
       "duree": "1h 46min",
       "horaires": [
-        "14:00"
+        "20:20"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/e1/e2/e1e26762a29dabe9fec6d1bf189bb4fa.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/312529-billie-a-la-croisee-des-mondes/"
+    },
+    {
+      "titre": "Dune",
+      "genre": "Film",
+      "duree": "2h 17min",
+      "horaires": [
+        "20:30"
+      ],
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/32/5f/325fcabf888af3b69428ce8e48921bf9.jpg",
+      "lien": "https://www.cinemamagic-creusot.fr/films/176-dune/"
+    },
+    {
+      "titre": "Le Père Noël est une ordure",
+      "genre": "Film",
+      "duree": "1h 31min",
+      "horaires": [
+        "21:00"
+      ],
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/c5/84/c5848ee8609edda26154f4a94a988121.jpg",
+      "lien": "https://www.cinemamagic-creusot.fr/films/4478-le-pere-noel-est-une-ordure/"
     }
   ]
 }
