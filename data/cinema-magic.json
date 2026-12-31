@@ -3,15 +3,24 @@
   "ville": "Le Creusot",
   "date": "2026-12-31",
   "dateLabel": "Aujourd'hui",
-  "scraped_at": "2026-12-31T01:29:53.074Z",
+  "scraped_at": "2026-12-31T09:58:06.356Z",
   "films": [
+    {
+      "titre": "Somnambule",
+      "genre": "Film",
+      "duree": "1h 32min",
+      "horaires": [
+        "14:00"
+      ],
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/7c/c9/7cc9a095fd74998265f8fa82c191593d.jpg",
+      "lien": "https://www.cinemamagic-creusot.fr/films/1000023611-somnambule/"
+    },
     {
       "titre": "Avis de tempête",
       "genre": "Film",
       "duree": "1h 31min",
       "horaires": [
-        "14:10",
-        "19:00"
+        "13:40"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/ea/82/ea82a83d6de64982d08541efb4ae1ca5.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/1000031926-avis-de-tempete/"
@@ -21,7 +30,7 @@
       "genre": "Film",
       "duree": "1h 37min",
       "horaires": [
-        "21:10"
+        "16:30"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/8b/ca/8bca462d9e107ceacccff8e106e52baa.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/1000036227-lhomme-qui-senvola/"
@@ -31,29 +40,17 @@
       "genre": "Film",
       "duree": "1h 38min",
       "horaires": [
-        "16:20"
+        "14:15"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/ab/52/ab526f846201e888649223195b50d77d.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/1000004507-angry-birds-la-grande-envolee/"
-    },
-    {
-      "titre": "I Play Rocky",
-      "genre": "Film",
-      "duree": "2h 8min",
-      "horaires": [
-        "16:45",
-        "21:00"
-      ],
-      "affiche": "https://all.web.img.acsta.net/r_250_x/img/c9/87/c987728956b7340e22556d9a7502af9d.jpg",
-      "lien": "https://www.cinemamagic-creusot.fr/films/1000002678-i-play-rocky/"
     },
     {
       "titre": "Jumanji : Bienvenue dans notre monde",
       "genre": "Film",
       "duree": "2h 1min",
       "horaires": [
-        "13:50",
-        "18:15"
+        "16:40"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/22/8f/228f67224e6ed8c4b53925421847d4e0.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/274111-jumanji-bienvenue-dans-notre-monde/"
@@ -63,8 +60,7 @@
       "genre": "Film",
       "duree": "2h 31min",
       "horaires": [
-        "15:50",
-        "20:40"
+        "16:15"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/96/b8/96b820cf08a6a55ab2349f24a374567f.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/269068-avengers-doomsday/"
@@ -74,7 +70,7 @@
       "genre": "Film",
       "duree": "1h 30min",
       "horaires": [
-        "16:15"
+        "14:20"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/99/f5/99f561c6fd04c19f09b4622b4b71ee5a.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/319971-carmen-loiseau-rebelle/"
@@ -84,8 +80,7 @@
       "genre": "Film",
       "duree": "2h 31min",
       "horaires": [
-        "16:00",
-        "20:45"
+        "13:45"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/21/29/2129fe829e43bdd836a3219ee3636b3c.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/324508-dune-troisieme-partie/"
@@ -95,43 +90,20 @@
       "genre": "Film",
       "duree": "2h 18min",
       "horaires": [
-        "13:45",
-        "18:20"
+        "16:20"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/03/32/0332a2d334cbea8daf1ef07ddbe68a6f.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/1000018371-changer-leau-des-fleurs/"
     },
     {
-      "titre": "Astérix - Le Royaume de Nubie",
+      "titre": "Concert De Noël 2026 D'André Rieu : Let It Snow",
       "genre": "Film",
-      "duree": "1h 26min",
+      "duree": "2h 45min",
       "horaires": [
-        "14:00",
-        "18:45"
+        "15:30"
       ],
-      "affiche": "https://all.web.img.acsta.net/r_250_x/img/5d/82/5d822abd6caebdff0b065a16e93b7f76.jpg",
-      "lien": "https://www.cinemamagic-creusot.fr/films/313265-asterix-le-royaume-de-nubie/"
-    },
-    {
-      "titre": "Ulya",
-      "genre": "Film",
-      "duree": "1h 42min",
-      "horaires": [
-        "19:10"
-      ],
-      "affiche": "https://all.web.img.acsta.net/r_250_x/img/a6/15/a615219c778a4c61d3cd95a7fb4f2271.jpg",
-      "lien": "https://www.cinemamagic-creusot.fr/films/1000028480-ulya/"
-    },
-    {
-      "titre": "La Ville et les Chiens",
-      "genre": "Film",
-      "duree": "2h 15min",
-      "horaires": [
-        "14:10",
-        "21:10"
-      ],
-      "affiche": "https://all.web.img.acsta.net/r_250_x/img/58/14/5814cf95543f16db86b0bfa070e08e85.jpg",
-      "lien": "https://www.cinemamagic-creusot.fr/films/5465-la-ville-et-les-chiens/"
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/01/95/0195a72bd9a0cf868cb0fc6f19a4723f.jpg",
+      "lien": "https://www.cinemamagic-creusot.fr/films/1000042502-concert-de-noel-2026-dandre-rieu-let-it-snow/"
     }
   ]
 }
