@@ -3,18 +3,8 @@
   "ville": "Le Creusot",
   "date": "2026-12-31",
   "dateLabel": "Aujourd'hui",
-  "scraped_at": "2026-12-31T09:58:06.356Z",
+  "scraped_at": "2026-12-31T19:14:15.539Z",
   "films": [
-    {
-      "titre": "Somnambule",
-      "genre": "Film",
-      "duree": "1h 32min",
-      "horaires": [
-        "14:00"
-      ],
-      "affiche": "https://all.web.img.acsta.net/r_250_x/img/7c/c9/7cc9a095fd74998265f8fa82c191593d.jpg",
-      "lien": "https://www.cinemamagic-creusot.fr/films/1000023611-somnambule/"
-    },
     {
       "titre": "Avis de tempête",
       "genre": "Film",
@@ -94,6 +84,16 @@
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/03/32/0332a2d334cbea8daf1ef07ddbe68a6f.jpg",
       "lien": "https://www.cinemamagic-creusot.fr/films/1000018371-changer-leau-des-fleurs/"
+    },
+    {
+      "titre": "Astérix - Le Royaume de Nubie",
+      "genre": "Film",
+      "duree": "1h 26min",
+      "horaires": [
+        "14:10"
+      ],
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/5d/82/5d822abd6caebdff0b065a16e93b7f76.jpg",
+      "lien": "https://www.cinemamagic-creusot.fr/films/313265-asterix-le-royaume-de-nubie/"
     },
     {
       "titre": "Concert De Noël 2026 D'André Rieu : Let It Snow",
