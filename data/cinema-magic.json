@@ -1,9 +1,9 @@
 {
   "cinema": "Cinema Magic",
   "ville": "Le Creusot",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "dateLabel": "Aujourd'hui",
-  "scraped_at": "2026-12-31T19:14:15.539Z",
+  "scraped_at": "2027-01-01T01:44:33.299Z",
   "films": [
     {
       "titre": "Avis de tempête",
